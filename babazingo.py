@@ -180,7 +180,7 @@ def bot_dongusu():
                 # TUŞLAMA
                 time.sleep(random.uniform(0.6, 0.9))
                 sert_tus_bas(KULLANILACAK_TUS) 
-                time.sleep(random.uniform(1.5, 1.8)) 
+                time.sleep(random.uniform(0.5, 0.8)) 
                 sert_tus_bas(KULLANILACAK_TUS)
                 time.sleep(0.4)
 
